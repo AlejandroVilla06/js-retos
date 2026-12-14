@@ -6,13 +6,17 @@ JavaScript algorithm challenges from the RIWI program, organized by week. Each w
 
 ## How to Run
 
-Challenges are plain JavaScript files executed with Node.js. Once a challenge exists, run it from the repository root, for example (future example):
+Challenges are plain JavaScript files executed with Node.js. From the repository root, run the current challenge:
 
 ```bash
-node semana-01/reto-01.js
+node semana-01/dia-01-variables-y-tipos/medio-odometro-del-ciclista/index.js
 ```
 
-The file above is a placeholder for a future challenge and does not exist yet.
+Run the tests (Node built-in test runner):
+
+```bash
+node --test tests/*.test.cjs
+```
 
 ## Technologies
 
